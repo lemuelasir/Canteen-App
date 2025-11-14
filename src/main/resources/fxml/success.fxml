@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="myapp.controllers.SuccessController"
+      alignment="CENTER"
+      spacing="30"
+      styleClass="root-container">
+    
+    <padding>
+        <Insets top="100" right="50" bottom="100" left="50"/>
+    </padding>
+    
+    <Label text="✓" styleClass="success-icon">
+        <font>
+            <Font size="80"/>
+        </font>
+    </Label>
+    
+    <Label text="Order Placed Successfully!" styleClass="title-label">
+        <font>
+            <Font name="System Bold" size="32"/>
+        </font>
+    </Label>
+    
+    <Label text="Your order has been confirmed and will be prepared shortly." styleClass="field-label">
+        <font>
+            <Font size="16"/>
+        </font>
+    </Label>
+    
+    <VBox spacing="15" alignment="CENTER" maxWidth="300">
+        <padding>
+            <Insets top="30"/>
+        </padding>
+        
+        <Button text="Back to Menu" onAction="#handleBackToMenu" styleClass="primary-button" maxWidth="Infinity">
+            <font>
+                <Font size="16"/>
+            </font>
+        </Button>
+        
+        <Button text="Logout" onAction="#handleLogout" styleClass="secondary-button" maxWidth="Infinity">
+            <font>
+                <Font size="16"/>
+            </font>
+        </Button>
+    </VBox>
+</VBox>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="myapp.controllers.CartController"
+            styleClass="root-container">
+    
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20" styleClass="header-bar">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+            <Label text="Cart" styleClass="title-label">
+            <font>
+                    <Font name="System Bold" size="28"/>
+                </font>
+            </Label>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Back to Menu" onAction="#handleBackToMenu" styleClass="secondary-button"/>
+        </HBox>
+    </top>
+<center>
+    <ScrollPane fitToWidth="true" styleClass="scroll-pane">
+        <VBox fx:id="cartContainer" spacing="15" styleClass="content-container">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+        </VBox>
+    </ScrollPane>
+</center>
+
+<bottom>
+    <VBox spacing="15" styleClass="footer-bar">
+        <padding>
+            <Insets top="20" right="20" bottom="20" left="20"/>
+        </padding>
+        <Label fx:id="totalLabel" text="Total: ₹0.00" styleClass="total-label">
+            <font>
+                <Font name="System Bold" size="24"/>
+            </font>
+        </Label>
+        <Button text="Proceed to Payment" onAction="#handleProceedToPayment" styleClass="primary-button" maxWidth="Infinity"/>
+    </VBox>
+</bottom>
+</BorderPane> 
